@@ -1,0 +1,2 @@
+# BIOFORGE-AI-An-Intelligent-Self-Healing-Bioinformatics-Pipeline-Monitoring-and-Anomaly-Detection-
+BIOFORGE AI is an intelligent bioinformatics platform that analyzes FASTA, FASTQ, and VCF files and performs automated quality checks. It uses machine learning to detect pipeline anomalies, classify failures, and recommend corrective actions. Its goal is to improve the reliability, transparency, and reproducibility of bioinformatics workflows
